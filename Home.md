@@ -1,1 +1,1 @@
-Welcome to the practising_pact wiki!
+# Practising Pact
