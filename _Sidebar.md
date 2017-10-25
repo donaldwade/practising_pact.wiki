@@ -1,1 +1,5 @@
-Test thing
+This is a sidebar
+
+Testing testing
+
+Testing testing
